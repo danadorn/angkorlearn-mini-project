@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Learn about AngkorLearn – our mission to democratize quality education across Cambodia. Meet our team of expert Cambodian instructors." />
+  <meta name="keywords" content="AngkorLearn about, Cambodia education mission, EdTech team, Khmer learning platform" />
+  <meta name="author" content="AngkorLearn Institute" />
+  <title>About AngkorLearn – Our Mission & Team</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" role="navigation" aria-label="Main navigation">
+  <div style="max-width:1200px; margin:0 auto; padding:0 24px;">
+    <div style="display:flex; align-items:center; justify-content:space-between; height:68px;">
+
+      <!-- Logo -->
+      <a href="index.html" style="display:flex; align-items:center; gap:10px; text-decoration:none;">
+        <img style="width: 40px;" src="./assets/image.png" alt="AngkorLearn Logo">
+        <span class="font-display" style="font-size:1.3rem; font-weight:700; color:var(--saffron);">Angkor<span style="color:var(--jade);">Learn</span></span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <div style="display:flex; gap:32px; align-items:center;" class="hidden-mobile">
+        <a href="index.html"    class="nav-link">Home</a>
+        <a href="about.html"   class="nav-link">About</a>
+        <a href="courses.html" class="nav-link">Courses</a>
+        <a href="blog.html"    class="nav-link">Blog</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+
+      <!-- Actions -->
+      <div style="display:flex; align-items:center; gap:12px;">
+        <label class="relative inline-flex items-center cursor-pointer" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <input type="checkbox" id="darkToggle" class="sr-only peer">
+          <div class="w-11 h-6 bg-gray-200 peer-focus:outline-none rounded-full peer dark:bg-gray-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-[var(--saffron)]"></div>
+        </label>
+        <a href="courses.html" class="btn-primary" style="padding:9px 20px; font-size:14px;">Start Learning</a>
+        <!-- Hamburger (mobile) -->
+        <button id="menuBtn" style="display:none; background:none; border:none; font-size:24px; cursor:pointer; color:inherit;" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" role="menu">
+      <a href="index.html"    class="nav-link" role="menuitem">Home</a>
+      <a href="about.html"   class="nav-link" role="menuitem">About</a>
+      <a href="courses.html" class="nav-link" role="menuitem">Courses</a>
+      <a href="blog.html"    class="nav-link" role="menuitem">Blog</a>
+      <a href="contact.html" class="nav-link" role="menuitem">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+  <!-- HERO / PAGE HEADER -->
+  <section class="hero-pattern" style="padding:80px 24px 64px; text-align:center; position:relative; overflow:hidden;">
+    <div class="angkor-accent" style="top:-100px; right:-100px;"></div>
+    <div style="max-width:700px; margin:0 auto; position:relative; z-index:1;" class="reveal">
+      <span class="section-tag">Our Story</span>
+      <h1 class="font-display" style="font-size:3rem; margin:16px 0; line-height:1.15;">Building Cambodia's<br/><span style="color:var(--saffron);">Digital Future</span></h1>
+      <p style="font-size:1.05rem; color:#666; line-height:1.7;">AngkorLearn was born from a simple belief: every Cambodian deserves access to world-class education, regardless of location or income.</p>
+    </div>
+  </section>
+
+  <!-- MISSION + VISION -->
+  <section style="padding:80px 24px;" aria-labelledby="mission-heading">
+    <div style="max-width:1200px; margin:0 auto;">
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;">
+
+        <!-- Left: Story -->
+        <div class="reveal">
+          <span class="section-tag">Why We Exist</span>
+          <h2 id="mission-heading" class="font-display" style="font-size:2.2rem; margin:12px 0 20px; line-height:1.2;">More Than Just Courses — A Movement</h2>
+          <p style="color:#666; line-height:1.8; margin-bottom:16px;">
+            In 2021, our founders — three graduates from RUPP and ITC — noticed a painful gap: Cambodia's tech sector was booming, but quality tech education remained out of reach for most Cambodians.
+          </p>
+          <p style="color:#666; line-height:1.8; margin-bottom:16px;">
+            University programs were expensive and rigid. International platforms like Coursera and Udemy were too generic — no Khmer language, no local context, no affordable pricing in USD/Riel.
+          </p>
+          <p style="color:#666; line-height:1.8; margin-bottom:28px;">
+            AngkorLearn was the answer: Cambodian instructors, Khmer & English content, local pricing via ABA Pay and Wing, and real job-market-aligned curriculum. Today, we've helped over 12,000 learners start new careers.
+          </p>
+          <div style="display:flex; gap:20px; flex-wrap:wrap;">
+            <div style="padding:16px 20px; background:rgba(244,132,31,0.06); border-radius:12px; border-left:4px solid var(--saffron);">
+              <div class="font-display" style="font-size:1.6rem; font-weight:700; color:var(--saffron);">2021</div>
+              <div style="font-size:13px; color:#888; margin-top:2px;">Founded in Phnom Penh</div>
+            </div>
+            <div style="padding:16px 20px; background:rgba(13,107,94,0.06); border-radius:12px; border-left:4px solid var(--jade);">
+              <div class="font-display" style="font-size:1.6rem; font-weight:700; color:var(--jade);">25 Provinces</div>
+              <div style="font-size:13px; color:#888; margin-top:2px;">Learners across Cambodia</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Values Cards -->
+        <div class="reveal reveal-delay-1">
+          <div style="display:grid; gap:16px;">
+            <div class="card" style="padding:24px; display:flex; gap:16px; align-items:flex-start;">
+              <div style="font-size:28px; flex-shrink:0;">🎯</div>
+              <div>
+                <h3 style="font-weight:700; margin-bottom:6px; font-size:1rem;">Mission</h3>
+                <p style="font-size:14px; color:#888; line-height:1.6;">Democratize quality digital education across Cambodia, making world-class learning affordable and accessible to every Khmer learner.</p>
+              </div>
+            </div>
+            <div class="card" style="padding:24px; display:flex; gap:16px; align-items:flex-start;">
+              <div style="font-size:28px; flex-shrink:0;">🌟</div>
+              <div>
+                <h3 style="font-weight:700; margin-bottom:6px; font-size:1rem;">Vision</h3>
+                <p style="font-size:14px; color:#888; line-height:1.6;">To become Southeast Asia's most trusted local EdTech platform, producing 100,000 skilled digital professionals by 2030.</p>
+              </div>
+            </div>
+            <div class="card" style="padding:24px; display:flex; gap:16px; align-items:flex-start;">
+              <div style="font-size:28px; flex-shrink:0;">💎</div>
+              <div>
+                <h3 style="font-weight:700; margin-bottom:6px; font-size:1rem;">Values</h3>
+                <p style="font-size:14px; color:#888; line-height:1.6;">Quality-first, Cambodian-first, community-driven. We believe in practical learning, local relevance, and measurable career outcomes.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider" style="margin:0 auto; max-width:1200px;"></div>
+
+  <!-- TEAM SECTION -->
+  <section style="padding:20px 24px 80px;" aria-labelledby="team-heading">
+    <div style="max-width:1200px; margin:0 auto;">
+      <div style="text-align:center; margin-bottom:56px;" class="reveal">
+        <span class="section-tag">The People</span>
+        <h2 id="team-heading" class="font-display" style="font-size:2.4rem; margin-top:8px;">Meet Our Team</h2>
+        <p style="color:#666; margin-top:12px; max-width:480px; margin-left:auto; margin-right:auto;">Educators, developers, and designers passionate about Cambodia's digital future.</p>
+      </div>
+
+      <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 4fr)); gap:24px;">
+
+        <div class="card team-card reveal">
+          <img style="width: 130px; height: 130px; border-radius: 50%; object-fit: cover; margin: 20px;" src="./assets/author.jpg" alt="Sopheak Meng">
+          <h3 class="font-display" style="font-weight:700; font-size:1rem; margin-bottom:4px;">Sopheak Meng</h3>
+          <p style="color:var(--saffron); font-size:13px; font-weight:600; margin-bottom:10px;">Co-Founder & CEO</p>
+          <p style="color:#888; font-size:13px; line-height:1.6;">Ex-RUPP lecturer. Full-stack developer with 10+ years experience at Cambodian tech startups.</p>
+        </div>
+
+        <div class="card team-card reveal reveal-delay-1">
+          <img style="width: 130px; height: 130px; border-radius: 50%; object-fit: cover; margin: 20px;" src="./assets/author.jpg" alt="Sopheak Meng">
+          <h3 class="font-display" style="font-weight:700; font-size:1rem; margin-bottom:4px;">Dara Chea</h3>
+          <p style="color:var(--jade); font-size:13px; font-weight:600; margin-bottom:10px;">Co-Founder & CTO</p>
+          <p style="color:#888; font-size:13px; line-height:1.6;">Data scientist and ML engineer. Former analyst at a major Cambodian bank. ITC graduate.</p>
+        </div>
+
+        <div class="card team-card reveal reveal-delay-2">
+          <img style="width: 130px; height: 130px; border-radius: 50%; object-fit: cover; margin: 20px;" src="./assets/author.jpg" alt="Sopheak Meng">
+          <h3 class="font-display" style="font-weight:700; font-size:1rem; margin-bottom:4px;">Sreyleak Pov</h3>
+          <p style="color:#a855f7; font-size:13px; font-weight:600; margin-bottom:10px;">Head of Design</p>
+          <p style="color:#888; font-size:13px; line-height:1.6;">Award-winning UX designer. Worked with Sabay Digital and multiple Phnom Penh agencies.</p>
+        </div>
+
+        <div class="card team-card reveal reveal-delay-2">
+          <img style="width: 130px; height: 130px; border-radius: 50%; object-fit: cover; margin: 20px;" src="./assets/author.jpg" alt="Sopheak Meng">
+          <h3 class="font-display" style="font-weight:700; font-size:1rem; margin-bottom:4px;">Sreyleak Pov</h3>
+          <p style="color:#a855f7; font-size:13px; font-weight:600; margin-bottom:10px;">Head of Design</p>
+          <p style="color:#888; font-size:13px; line-height:1.6;">Award-winning UX designer. Worked with Sabay Digital and multiple Phnom Penh agencies.</p>
+        </div>
+
+        <div class="card team-card reveal reveal-delay-2">
+          <img style="width: 130px; height: 130px; border-radius: 50%; object-fit: cover; margin: 20px;" src="./assets/author.jpg" alt="Sopheak Meng">
+          <h3 class="font-display" style="font-weight:700; font-size:1rem; margin-bottom:4px;">Sreyleak Pov</h3>
+          <p style="color:#a855f7; font-size:13px; font-weight:600; margin-bottom:10px;">Head of Design</p>
+          <p style="color:#888; font-size:13px; line-height:1.6;">Award-winning UX designer. Worked with Sabay Digital and multiple Phnom Penh agencies.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MILESTONES TIMELINE -->
+  <section style="padding:0 24px 80px;" aria-labelledby="timeline-heading">
+    <div style="max-width:800px; margin:0 auto;">
+      <div style="text-align:center; margin-bottom:48px;" class="reveal">
+        <span class="section-tag">Our Journey</span>
+        <h2 id="timeline-heading" class="font-display" style="font-size:2.2rem; margin-top:8px;">How We Got Here</h2>
+      </div>
+      <div style="position:relative; padding-left:40px; border-left:3px solid rgba(244,132,31,0.2);">
+
+        <div class="reveal" style="margin-bottom:36px; position:relative;">
+          <div style="position:absolute; left:-52px; top:4px; width:24px; height:24px; background:var(--saffron); border-radius:50%; border:3px solid var(--cream);"></div>
+          <div style="font-size:12px; font-weight:700; color:var(--saffron); margin-bottom:4px; letter-spacing:0.05em;">JANUARY 2021</div>
+          <h3 style="font-weight:700; margin-bottom:6px;">AngkorLearn Founded</h3>
+          <p style="color:#888; font-size:14px; line-height:1.6;">Three RUPP graduates launched the platform with just 5 courses and a vision. First 100 students enrolled within 2 weeks.</p>
+        </div>
+
+        <div class="reveal" style="margin-bottom:36px; position:relative;">
+          <div style="position:absolute; left:-52px; top:4px; width:24px; height:24px; background:var(--jade); border-radius:50%; border:3px solid var(--cream);"></div>
+          <div style="font-size:12px; font-weight:700; color:var(--jade); margin-bottom:4px; letter-spacing:0.05em;">JUNE 2021</div>
+          <h3 style="font-weight:700; margin-bottom:6px;">First Funding Round</h3>
+          <p style="color:#888; font-size:14px; line-height:1.6;">Raised $150,000 from Cambodian Impact Fund. Expanded to 30 courses across 4 categories.</p>
+        </div>
+
+        <div class="reveal" style="margin-bottom:36px; position:relative;">
+          <div style="position:absolute; left:-52px; top:4px; width:24px; height:24px; background:#3b82f6; border-radius:50%; border:3px solid var(--cream);"></div>
+          <div style="font-size:12px; font-weight:700; color:#3b82f6; margin-bottom:4px; letter-spacing:0.05em;">MARCH 2022</div>
+          <h3 style="font-weight:700; margin-bottom:6px;">5,000 Students Milestone</h3>
+          <p style="color:#888; font-size:14px; line-height:1.6;">Reached 5,000 enrolled students. Launched mobile app (iOS & Android) and Khmer subtitles on all courses.</p>
+        </div>
+
+        <div class="reveal" style="margin-bottom:36px; position:relative;">
+          <div style="position:absolute; left:-52px; top:4px; width:24px; height:24px; background:#a855f7; border-radius:50%; border:3px solid var(--cream);"></div>
+          <div style="font-size:12px; font-weight:700; color:#a855f7; margin-bottom:4px; letter-spacing:0.05em;">DECEMBER 2023</div>
+          <h3 style="font-weight:700; margin-bottom:6px;">Partnership with 50+ Employers</h3>
+          <p style="color:#888; font-size:14px; line-height:1.6;">Signed MoUs with ABA Bank, Sabay Digital, Smart Axiata, and Wing to fast-track certificate holder hiring.</p>
+        </div>
+
+        <div class="reveal" style="position:relative;">
+          <div style="position:absolute; left:-52px; top:4px; width:24px; height:24px; background:var(--saffron); border-radius:50%; border:3px solid var(--cream);"></div>
+          <div style="font-size:12px; font-weight:700; color:var(--saffron); margin-bottom:4px; letter-spacing:0.05em;">TODAY — 2025</div>
+          <h3 style="font-weight:700; margin-bottom:6px;">12,400+ Learners & Growing</h3>
+          <p style="color:#888; font-size:14px; line-height:1.6;">180+ courses, 64 instructors, learners in all 25 provinces. Building toward 50,000 learners by 2026.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNERS -->
+  <section style="background:var(--cream); padding:60px 24px;" aria-labelledby="partners-heading">
+    <div style="max-width:1200px; margin:0 auto; text-align:center;">
+      <span class="section-tag">Partners & Supporters</span>
+      <h2 id="partners-heading" class="font-display" style="font-size:1.8rem; margin:12px 0 40px;">Organizations That Believe in Our Mission</h2>
+      <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(180px, 1fr)); gap:20px;">
+        <div class="card" style="padding:24px; text-align:center;">
+          <div style="font-size:28px; margin-bottom:8px;"></div>
+          <div style="font-weight:700; font-size:14px;">ABA Bank</div>
+          <div style="font-size:12px; color:#888; margin-top:4px;">Preferred Payment Partner</div>
+        </div>
+        <div class="card" style="padding:24px; text-align:center;">
+          <div style="font-size:28px; margin-bottom:8px;"></div>
+          <div style="font-weight:700; font-size:14px;">Smart Axiata</div>
+          <div style="font-size:12px; color:#888; margin-top:4px;">Connectivity Partner</div>
+        </div>
+        <div class="card" style="padding:24px; text-align:center;">
+          <div style="font-size:28px; margin-bottom:8px;"></div>
+          <div style="font-weight:700; font-size:14px;">Sabay Digital</div>
+          <div style="font-size:12px; color:#888; margin-top:4px;">Hiring Partner</div>
+        </div>
+        <div class="card" style="padding:24px; text-align:center;">
+          <div style="font-size:28px; margin-bottom:8px;"></div>
+          <div style="font-weight:700; font-size:14px;">Wing Bank</div>
+          <div style="font-size:12px; color:#888; margin-top:4px;">Payment Partner</div>
+        </div>
+        <div class="card" style="padding:24px; text-align:center;">
+          <div style="font-size:28px; margin-bottom:8px;"></div>
+          <div style="font-weight:700; font-size:14px;">RUPP</div>
+          <div style="font-size:12px; color:#888; margin-top:4px;">Academic Partner</div>
+        </div>
+        <div class="card" style="padding:24px; text-align:center;">
+          <div style="font-size:28px; margin-bottom:8px;"></div>
+          <div style="font-weight:700; font-size:14px;">CIF</div>
+          <div style="font-size:12px; color:#888; margin-top:4px;">Impact Investor</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer" style="padding:60px 24px 32px;" role="contentinfo">
+  <div style="max-width:1200px; margin:0 auto;">
+    <div style="display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:48px; margin-bottom:48px;">
+
+      <div>
+        <div style="display:flex; align-items:center; gap:10px; margin-bottom:16px;">
+        <img style="width: 40px;" src="./assets/image.png" alt="AngkorLearn Logo">
+        <span class="font-display" style="font-size:1.2rem; font-weight:700; color:#fff;">AngkorLearn</span>
+        </div>
+        <p style="font-size:14px; line-height:1.7; color:#6b7280; max-width:280px;">Cambodia's premier online learning platform. Empowering the next generation of digital talent through accessible, expert-led education.</p>
+        <div style="display:flex; gap:12px; margin-top:20px;">
+          <a href="#" style="color:#6b7280; font-size:18px; transition:color 0.2s;" onmouseover="this.style.color='#F4841F'" onmouseout="this.style.color='#6b7280'"></a>
+          <a href="#" style="color:#6b7280; font-size:18px; transition:color 0.2s;" onmouseover="this.style.color='#F4841F'" onmouseout="this.style.color='#6b7280'"></a>
+          <a href="#" style="color:#6b7280; font-size:18px; transition:color 0.2s;" onmouseover="this.style.color='#F4841F'" onmouseout="this.style.color='#6b7280'"></a>
+          <a href="#" style="color:#6b7280; font-size:18px; transition:color 0.2s;" onmouseover="this.style.color='#F4841F'" onmouseout="this.style.color='#6b7280'"></a>
+        </div>
+      </div>
+
+      <div>
+        <h3 style="color:#fff; font-weight:700; margin-bottom:16px; font-size:15px;">Platform</h3>
+        <a class="footer-link" href="courses.html">All Courses</a>
+        <a class="footer-link" href="about.html">About Us</a>
+        <a class="footer-link" href="blog.html">Blog</a>
+        <a class="footer-link" href="contact.html">Contact</a>
+      </div>
+
+      <div>
+        <h3 style="color:#fff; font-weight:700; margin-bottom:16px; font-size:15px;">Categories</h3>
+        <a class="footer-link" href="courses.html">Web Development</a>
+        <a class="footer-link" href="courses.html">Data Science</a>
+        <a class="footer-link" href="courses.html">UI/UX Design</a>
+        <a class="footer-link" href="courses.html">Digital Marketing</a>
+      </div>
+
+      <div>
+        <h3 style="color:#fff; font-weight:700; margin-bottom:16px; font-size:15px;">Support</h3>
+        <a class="footer-link" href="contact.html">Help Center</a>
+        <a class="footer-link" href="#">Privacy Policy</a>
+        <a class="footer-link" href="#">Terms of Service</a>
+        <a class="footer-link" href="#">Become Instructor</a>
+      </div>
+    </div>
+    <div style="border-top:1px solid #1f2937; padding-top:24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+      <p style="font-size:13px; color:#6b7280;">© 2026 AngkorLearn. All rights reserved. Made with in Phnom Penh, Cambodia.</p>
+      <p style="font-size:13px; color:#6b7280;">🇰🇭 Institute of Science and Technology — Advanced Development</p>
+    </div>
+  </div>
+</footer>
+
+<button id="scrollTop" aria-label="Scroll to top">↑</button>
+<div id="toast" role="alert" aria-live="polite"></div>
+
+<style>
+  @media (max-width: 768px) {
+    .hidden-mobile { display: none !important; }
+    #menuBtn { display: block !important; }
+  }
+</style>
+<script src="js/main.js"></script>
+</body>
+</html>

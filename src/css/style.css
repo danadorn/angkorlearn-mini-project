@@ -1,0 +1,467 @@
+/* ============================================
+   AngkorLearn - Custom CSS
+   Tailwind CSS v4 is loaded via CDN
+   This file handles custom animations, fonts,
+   and styles that Tailwind doesn't cover
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=DM+Sans:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+/* ---- CSS Variables (Brand Colors) ---- */
+:root {
+  --saffron: #F4841F;
+  --saffron-dark: #d96e0a;
+  --jade: #0D6B5E;
+  --jade-light: #0f8a79;
+  --cream: #fcf9f5;
+  --dark-bg: #0f1117;
+  --dark-card: #1a1d27;
+  --dark-border: #2a2d3a;
+}
+
+/* ---- Base ---- */
+* { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: var(--cream);
+  color: #1a1a1a;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark {
+  background-color: var(--dark-bg);
+  color: #e8e8e8;
+}
+
+/* ---- Typography ---- */
+.font-display { font-family: 'Playfair Display', serif; }
+
+/* ---- Navbar ---- */
+.navbar {
+  background: white;
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(244, 132, 31, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: background 0.3s;
+}
+
+body.dark .navbar {
+  background: #111827;
+}
+
+.nav-link {
+  position: relative;
+  font-weight: 500;
+  color: #333;
+  transition: color 0.2s;
+  padding-bottom: 2px;
+}
+
+body.dark .nav-link { color: #ccc; }
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px; left: 0;
+  width: 0; height: 2px;
+  background: var(--saffron);
+  transition: width 0.3s;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after { width: 100%; }
+
+.nav-link:hover { color: var(--saffron); }
+
+/* ---- Buttons ---- */
+.btn-primary {
+  background: var(--saffron);
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+  display: inline-block;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-primary:hover {
+  background: var(--saffron-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(244, 132, 31, 0.35);
+}
+
+.btn-outline {
+  border: 2px solid var(--saffron);
+  color: var(--saffron);
+  padding: 10px 26px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.2s;
+  display: inline-block;
+  cursor: pointer;
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background: var(--saffron);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* ---- Cards ---- */
+.card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+body.dark .card {
+  background: var(--dark-card);
+  box-shadow: 0 2px 16px rgba(0,0,0,0.3);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.12);
+}
+
+body.dark .card:hover {
+  box-shadow: 0 16px 40px rgba(0,0,0,0.5);
+}
+
+/* ---- Hero Section ---- */
+.hero-pattern {
+  background-color: var(--cream);
+  background-image:
+    radial-gradient(circle at 20% 50%, rgba(244,132,31,0.08) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(13,107,94,0.08) 0%, transparent 50%);
+}
+
+body.dark .hero-pattern {
+  background-color: var(--dark-bg);
+  background-image:
+    radial-gradient(circle at 20% 50%, rgba(244,132,31,0.12) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(13,107,94,0.12) 0%, transparent 50%);
+}
+
+/* ---- Angkor Geometric Accent ---- */
+.angkor-accent {
+  position: absolute;
+  width: 300px; height: 300px;
+  border: 1px solid rgba(244, 132, 31, 0.12);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* ---- Section Titles ---- */
+.section-tag {
+  display: inline-block;
+  background: rgba(244, 132, 31, 0.12);
+  color: var(--saffron);
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+body.dark .section-tag {
+  background: rgba(244, 132, 31, 0.18);
+}
+
+/* ---- Stats Bar ---- */
+.stat-card {
+  background: var(--jade);
+  color: #fff;
+  border-radius: 12px;
+  padding: 28px 24px;
+  text-align: center;
+}
+
+/* ---- Course Badge ---- */
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.badge-saffron { background: rgba(244,132,31,0.12); color: var(--saffron); }
+.badge-jade    { background: rgba(13,107,94,0.12);  color: var(--jade);    }
+.badge-blue    { background: rgba(59,130,246,0.12); color: #3b82f6;        }
+
+/* ---- Progress Bar ---- */
+.progress-bar {
+  background: #eee;
+  border-radius: 99px;
+  height: 6px;
+  overflow: hidden;
+}
+
+body.dark .progress-bar { background: #333; }
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--saffron), var(--saffron-dark));
+  border-radius: 99px;
+  transition: width 1s ease;
+}
+
+/* ---- Testimonial ---- */
+.testimonial-card {
+  background: #fff;
+  border-left: 4px solid var(--saffron);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  transition: transform 0.2s;
+}
+
+body.dark .testimonial-card {
+  background: var(--dark-card);
+}
+
+.testimonial-card:hover { transform: translateY(-4px); }
+
+/* ---- Footer ---- */
+.footer {
+  background: #111827;
+  color: #9ca3af;
+}
+
+
+.footer-link {
+  color: #9ca3af;
+  transition: color 0.2s;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.footer-link:hover { color: var(--saffron); }
+
+/* ---- Mobile Menu ---- */
+#mobile-menu {
+  display: none;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px 0;
+  border-top: 1px solid rgba(244,132,31,0.15);
+  margin-top: 8px;
+}
+
+#mobile-menu.open { display: flex; }
+
+/* ---- Dark Mode Toggle ---- */
+.dark-toggle {
+  background: rgba(244,132,31,0.1);
+  border: 1px solid rgba(244,132,31,0.3);
+  border-radius: 99px;
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 20px;
+  line-height: 1;
+}
+
+.dark-toggle:hover {
+  background: var(--saffron);
+}
+
+/* ---- Scroll Animations ---- */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+.reveal-delay-4 { transition-delay: 0.4s; }
+
+/* ---- Form ---- */
+.form-input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1.5px solid #ddd;
+  border-radius: 10px;
+  background: #fff;
+  color: #1a1a1a;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 17px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  outline: none;
+}
+
+body.dark .form-input {
+  background: var(--dark-card);
+  border-color: var(--dark-border);
+  color: #e8e8e8;
+}
+
+.form-input:focus {
+  border-color: var(--saffron);
+  box-shadow: 0 0 0 3px rgba(244,132,31,0.12);
+}
+
+.form-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  font-size: 16px;
+  color: #444;
+}
+
+body.dark .form-label { color: #bbb; }
+
+/* ---- Divider ---- */
+.divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(244,132,31,0.3), transparent);
+  margin: 60px 0;
+}
+
+/* ---- Blog ---- */
+.blog-tag {
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--saffron);
+}
+
+/* ---- Hero Image Placeholder ---- */
+.img-placeholder {
+  background: linear-gradient(135deg, rgba(244,132,31,0.15), rgba(13,107,94,0.15));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(244,132,31,0.5);
+  font-size: 64px;
+}
+
+/* ---- Responsive Tweaks ---- */
+@media (max-width: 768px) {
+  .hero-title { font-size: 2.4rem !important; }
+}
+
+/* ---- Active Nav Highlight ---- */
+.nav-link.active { color: var(--saffron); }
+
+/* ---- Scroll to Top ---- */
+#scrollTop {
+  position: fixed;
+  bottom: 28px; right: 28px;
+  background: var(--saffron);
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 44px; height: 44px;
+  font-size: 20px;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s, transform 0.3s;
+  z-index: 999;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 16px rgba(244,132,31,0.4);
+}
+
+#scrollTop.show { opacity: 1; pointer-events: all; }
+#scrollTop:hover { transform: translateY(-3px); }
+
+/* ---- Toast Notification ---- */
+#toast {
+  position: fixed;
+  bottom: 80px; right: 28px;
+  background: var(--jade);
+  color: #fff;
+  padding: 14px 22px;
+  border-radius: 10px;
+  font-weight: 500;
+  transform: translateY(20px);
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s;
+  z-index: 9999;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+}
+
+#toast.show { transform: translateY(0); opacity: 1; }
+
+/* ---- Team Card ---- */
+.team-card {
+  text-align: center;
+  padding: 32px 24px;
+}
+
+.team-avatar {
+  width: 88px; height: 88px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--saffron), var(--jade));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 32px;
+  margin: 0 auto 16px;
+  color: #fff;
+  font-weight: 700;
+  font-family: 'Playfair Display', serif;
+}
+
+/* ---- FAQ Accordion ---- */
+.faq-item {
+  border: 1.5px solid #eee;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 12px;
+  transition: border-color 0.2s;
+}
+
+body.dark .faq-item { border-color: var(--dark-border); }
+
+.faq-item.open { border-color: var(--saffron); }
+
+.faq-question {
+  padding: 18px 20px;
+  cursor: pointer;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  transition: background 0.2s;
+}
+
+body.dark .faq-question { background: var(--dark-card); }
+.faq-item.open .faq-question { background: rgba(244,132,31,0.04); }
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, padding 0.3s;
+  background: #fff;
+  padding: 0 20px;
+  color: #666;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+body.dark .faq-answer { background: var(--dark-card); color: #999; }
+.faq-item.open .faq-answer { max-height: 200px; padding: 0 20px 18px; }
+
+.faq-icon { transition: transform 0.3s; font-style: normal; }
+.faq-item.open .faq-icon { transform: rotate(45deg); }

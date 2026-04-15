@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Browse 180+ online courses in Web Development, Data Science, UI/UX Design, Digital Marketing, and more – taught by Cambodian experts at AngkorLearn." />
+  <meta name="keywords" content="online courses Cambodia, web development course Phnom Penh, data science Khmer, UI/UX design course" />
+  <meta name="author" content="AngkorLearn Institute" />
+  <title>Courses – AngkorLearn | 180+ Online Courses</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" role="navigation" aria-label="Main navigation">
+  <div style="max-width:1200px; margin:0 auto; padding:0 24px;">
+    <div style="display:flex; align-items:center; justify-content:space-between; height:68px;">
+
+      <!-- Logo -->
+      <a href="index.html" style="display:flex; align-items:center; gap:10px; text-decoration:none;">
+        <img style="width: 40px;" src="./assets/image.png" alt="AngkorLearn Logo">
+        <span class="font-display" style="font-size:1.3rem; font-weight:700; color:var(--saffron);">Angkor<span style="color:var(--jade);">Learn</span></span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <div style="display:flex; gap:32px; align-items:center;" class="hidden-mobile">
+        <a href="index.html"    class="nav-link">Home</a>
+        <a href="about.html"   class="nav-link">About</a>
+        <a href="courses.html" class="nav-link">Courses</a>
+        <a href="blog.html"    class="nav-link">Blog</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+
+      <!-- Actions -->
+      <div style="display:flex; align-items:center; gap:12px;">
+        <label class="relative inline-flex items-center cursor-pointer" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <input type="checkbox" id="darkToggle" class="sr-only peer">
+          <div class="w-11 h-6 bg-gray-200 peer-focus:outline-none rounded-full peer dark:bg-gray-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-[var(--saffron)]"></div>
+        </label>
+        <a href="courses.html" class="btn-primary" style="padding:9px 20px; font-size:14px;">Start Learning</a>
+        <!-- Hamburger (mobile) -->
+        <button id="menuBtn" style="display:none; background:none; border:none; font-size:24px; cursor:pointer; color:inherit;" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" role="menu">
+      <a href="index.html"    class="nav-link" role="menuitem">Home</a>
+      <a href="about.html"   class="nav-link" role="menuitem">About</a>
+      <a href="courses.html" class="nav-link" role="menuitem">Courses</a>
+      <a href="blog.html"    class="nav-link" role="menuitem">Blog</a>
+      <a href="contact.html" class="nav-link" role="menuitem">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+  <!-- PAGE HEADER -->
+  <section class="hero-pattern" style="padding:64px 24px 48px; text-align:center;" aria-labelledby="courses-page-heading">
+    <div style="max-width:700px; margin:0 auto;" class="reveal">
+      <span class="section-tag">180+ Courses</span>
+      <h1 id="courses-page-heading" class="font-display" style="font-size:2.8rem; margin:12px 0 16px; line-height:1.15;">
+        Explore All <span style="color:var(--saffron);">Courses</span>
+      </h1>
+      <p style="color:#666; font-size:1.05rem; line-height:1.7;">Learn from Cambodia's best instructors. All courses include lifetime access, Khmer subtitles, and a verified certificate.</p>
+    </div>
+  </section>
+
+  <!-- FILTER BAR -->
+  <section style="padding:32px 24px; background:#fff; border-bottom:1px solid #f0e8dc; position:sticky; top:68px; z-index:99;">
+    <div style="max-width:1200px; margin:0 auto; display:flex; gap:10px; flex-wrap:wrap; justify-content:center;">
+      <button class="filter-btn btn-primary" data-filter="all" style="padding:9px 20px; font-size:13px;">All Courses</button>
+      <button class="filter-btn btn-outline" data-filter="webdev" style="padding:9px 20px; font-size:13px;">Web Dev</button>
+      <button class="filter-btn btn-outline" data-filter="data" style="padding:9px 20px; font-size:13px;">Data Science</button>
+      <button class="filter-btn btn-outline" data-filter="design" style="padding:9px 20px; font-size:13px;">UI/UX Design</button>
+      <button class="filter-btn btn-outline" data-filter="marketing" style="padding:9px 20px; font-size:13px;">Marketing</button>
+      <button class="filter-btn btn-outline" data-filter="business" style="padding:9px 20px; font-size:13px;">Business</button>
+    </div>
+  </section>
+
+  <!-- COURSE GRID -->
+  <section style="padding:60px 24px 80px;" aria-labelledby="courses-grid-heading">
+    <div style="max-width:1200px; margin:0 auto;">
+      <h2 id="courses-grid-heading" class="font-display" style="font-size:1.6rem; margin-bottom:32px;">All Available Courses <span style="color:#aaa; font-size:1.1rem; font-family:'DM Sans',sans-serif;">(12 courses)</span></h2>
+
+      <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:24px;">
+
+        <!-- Course 1 -->
+        <article class="card course-card reveal" data-category="webdev">
+          <img src="./assets/web-dev.jpg" alt="Web Development Course">
+          <div style="padding:20px;">
+            <div style="display:flex; gap:8px; margin-bottom:10px;">
+              <span class="badge badge-saffron">Web Dev</span>
+              <span class="badge badge-jade">Beginner</span>
+            </div>
+            <h3 class="font-display" style="font-size:1rem; font-weight:700; margin-bottom:8px;">Full-Stack Web Development with React & Node.js</h3>
+            <p style="font-size:13px; color:#888; margin-bottom:12px;">HTML, CSS, JS, React, Node.js, MongoDB. Build 5 real projects.</p>
+            <div style="font-size:12px; color:#aaa; margin-bottom:12px; display:flex; gap:12px; flex-wrap:wrap;">
+              <span>Sopheak Meng</span><span>⏱ 42hrs</span><span>⭐ 4.9 (412)</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="font-display" style="font-size:1.2rem; font-weight:700; color:var(--saffron);">$29</span>
+              <a href="#" class="btn-primary" style="padding:7px 16px; font-size:13px;">Enroll</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Course 2 -->
+        <article class="card course-card reveal reveal-delay-1" data-category="data">
+          <img src="./assets/web-dev.jpg" alt="Web Development Course">
+          <div style="padding:20px;">
+            <div style="display:flex; gap:8px; margin-bottom:10px;">
+              <span class="badge badge-blue">Data Science</span>
+              <span class="badge badge-jade">Intermediate</span>
+            </div>
+            <h3 class="font-display" style="font-size:1rem; font-weight:700; margin-bottom:8px;">Data Analytics & Python for Business Decisions</h3>
+            <p style="font-size:13px; color:#888; margin-bottom:12px;">Python, Pandas, NumPy, Power BI. Real Cambodia business datasets.</p>
+            <div style="font-size:12px; color:#aaa; margin-bottom:12px; display:flex; gap:12px; flex-wrap:wrap;">
+              <span>Dara Chea</span><span>⏱ 38hrs</span><span>⭐ 4.8 (287)</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="font-display" style="font-size:1.2rem; font-weight:700; color:var(--saffron);">$24</span>
+              <a href="#" class="btn-primary" style="padding:7px 16px; font-size:13px;">Enroll</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Course 3 -->
+        <article class="card course-card reveal reveal-delay-2" data-category="design">
+          <img src="./assets/web-dev.jpg" alt="Web Development Course">
+          <div style="padding:20px;">
+            <div style="display:flex; gap:8px; margin-bottom:10px;">
+              <span class="badge badge-saffron">Design</span>
+              <span class="badge" style="background:rgba(168,85,247,0.12); color:#a855f7;">All Levels</span>
+            </div>
+            <h3 class="font-display" style="font-size:1rem; font-weight:700; margin-bottom:8px;">UI/UX Design Masterclass with Figma</h3>
+            <p style="font-size:13px; color:#888; margin-bottom:12px;">Figma, wireframing, prototyping. Design for Cambodia's startups.</p>
+            <div style="font-size:12px; color:#aaa; margin-bottom:12px; display:flex; gap:12px; flex-wrap:wrap;">
+              <span>Sreyleak Pov</span><span>⏱ 30hrs</span><span>⭐ 4.9 (521)</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="font-display" style="font-size:1.2rem; font-weight:700; color:var(--saffron);">$19</span>
+              <a href="#" class="btn-primary" style="padding:7px 16px; font-size:13px;">Enroll</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Course 4 -->
+        <article class="card course-card reveal" data-category="marketing">
+          <img src="./assets/web-dev.jpg" alt="Web Development Course">
+          <div style="padding:20px;">
+            <div style="display:flex; gap:8px; margin-bottom:10px;">
+              <span class="badge" style="background:rgba(239,68,68,0.12); color:#ef4444;">Marketing</span>
+              <span class="badge badge-jade">Beginner</span>
+            </div>
+            <h3 class="font-display" style="font-size:1rem; font-weight:700; margin-bottom:8px;">Digital Marketing for Cambodian Businesses</h3>
+            <p style="font-size:13px; color:#888; margin-bottom:12px;">Facebook Ads, TikTok, SEO, Google Ads for the Cambodian market.</p>
+            <div style="font-size:12px; color:#aaa; margin-bottom:12px; display:flex; gap:12px; flex-wrap:wrap;">
+              <span>Rithea Noun</span><span>⏱ 22hrs</span><span>⭐ 4.7 (394)</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="font-display" style="font-size:1.2rem; font-weight:700; color:var(--saffron);">$15</span>
+              <a href="#" class="btn-primary" style="padding:7px 16px; font-size:13px;">Enroll</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Course 5 -->
+        <article class="card course-card reveal reveal-delay-1" data-category="webdev">
+          <img src="./assets/web-dev.jpg" alt="Web Development Course">
+          <div style="padding:20px;">
+            <div style="display:flex; gap:8px; margin-bottom:10px;">
+              <span class="badge badge-saffron">Web Dev</span>
+              <span class="badge" style="background:rgba(239,68,68,0.12); color:#ef4444;">Advanced</span>
+            </div>
+            <h3 class="font-display" style="font-size:1rem; font-weight:700; margin-bottom:8px;">Advanced React & TypeScript Engineering</h3>
+            <p style="font-size:13px; color:#888; margin-bottom:12px;">Hooks, Context, Redux, TypeScript, Testing. For senior devs.</p>
+            <div style="font-size:12px; color:#aaa; margin-bottom:12px; display:flex; gap:12px; flex-wrap:wrap;">
+              <span>Kanitha Sam</span><span>⏱ 36hrs</span><span>⭐ 5.0 (198)</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="font-display" style="font-size:1.2rem; font-weight:700; color:var(--saffron);">$35</span>
+              <a href="#" class="btn-primary" style="padding:7px 16px; font-size:13px;">Enroll</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Course 6 -->
+        <article class="card course-card reveal reveal-delay-2" data-category="business">
+          <img src="./assets/web-dev.jpg" alt="Web Development Course">
+          <div style="padding:20px;">
+            <div style="display:flex; gap:8px; margin-bottom:10px;">
+              <span class="badge" style="background:rgba(245,158,11,0.12); color:#f59e0b;">Business</span>
+              <span class="badge badge-jade">Beginner</span>
+            </div>
+            <h3 class="font-display" style="font-size:1rem; font-weight:700; margin-bottom:8px;">Startup & Entrepreneurship in Cambodia</h3>
+            <p style="font-size:13px; color:#888; margin-bottom:12px;">Business plan, funding, legal registration in Cambodia. Real case studies.</p>
+            <div style="font-size:12px; color:#aaa; margin-bottom:12px; display:flex; gap:12px; flex-wrap:wrap;">
+              <span>Sopheak Meng</span><span>⏱ 18hrs</span><span>⭐ 4.8 (156)</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="font-display" style="font-size:1.2rem; font-weight:700; color:var(--saffron);">$12</span>
+              <a href="#" class="btn-primary" style="padding:7px 16px; font-size:13px;">Enroll</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Course 7 -->
+        <article class="card course-card reveal" data-category="data">
+          <img src="./assets/web-dev.jpg" alt="Web Development Course">
+          <div style="padding:20px;">
+            <div style="display:flex; gap:8px; margin-bottom:10px;">
+              <span class="badge badge-blue">AI/ML</span>
+              <span class="badge" style="background:rgba(239,68,68,0.12); color:#ef4444;">Advanced</span>
+            </div>
+            <h3 class="font-display" style="font-size:1rem; font-weight:700; margin-bottom:8px;">Machine Learning & AI Fundamentals with Python</h3>
+            <p style="font-size:13px; color:#888; margin-bottom:12px;">Scikit-learn, TensorFlow basics, real ML projects for Cambodian use cases.</p>
+            <div style="font-size:12px; color:#aaa; margin-bottom:12px; display:flex; gap:12px; flex-wrap:wrap;">
+              <span>Dara Chea</span><span>⏱ 50hrs</span><span>⭐ 4.9 (89)</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="font-display" style="font-size:1.2rem; font-weight:700; color:var(--saffron);">$39</span>
+              <a href="#" class="btn-primary" style="padding:7px 16px; font-size:13px;">Enroll</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Course 8 -->
+        <article class="card course-card reveal reveal-delay-1" data-category="design">
+          <img src="./assets/web-dev.jpg" alt="Web Development Course">
+          <div style="padding:20px;">
+            <div style="display:flex; gap:8px; margin-bottom:10px;">
+              <span class="badge badge-saffron">Mobile</span>
+              <span class="badge badge-jade">Intermediate</span>
+            </div>
+            <h3 class="font-display" style="font-size:1rem; font-weight:700; margin-bottom:8px;">Mobile App Development with Flutter & Dart</h3>
+            <p style="font-size:13px; color:#888; margin-bottom:12px;">Build iOS & Android apps. Includes ABA Pay & Wing API integration.</p>
+            <div style="font-size:12px; color:#aaa; margin-bottom:12px; display:flex; gap:12px; flex-wrap:wrap;">
+              <span>Kanitha Sam</span><span>⏱ 44hrs</span><span>⭐ 4.8 (234)</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="font-display" style="font-size:1.2rem; font-weight:700; color:var(--saffron);">$32</span>
+              <a href="#" class="btn-primary" style="padding:7px 16px; font-size:13px;">Enroll</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Course 9 -->
+        <article class="card course-card reveal reveal-delay-2" data-category="marketing">
+          <img src="./assets/web-dev.jpg" alt="Web Development Course">
+          <div style="padding:20px;">
+            <div style="display:flex; gap:8px; margin-bottom:10px;">
+              <span class="badge" style="background:rgba(239,68,68,0.12); color:#ef4444;">Content</span>
+              <span class="badge badge-jade">Beginner</span>
+            </div>
+            <h3 class="font-display" style="font-size:1rem; font-weight:700; margin-bottom:8px;">Video Content Creation for TikTok & YouTube</h3>
+            <p style="font-size:13px; color:#888; margin-bottom:12px;">Script, shoot, edit, and monetize video content. Grow Cambodian audiences.</p>
+            <div style="font-size:12px; color:#aaa; margin-bottom:12px; display:flex; gap:12px; flex-wrap:wrap;">
+              <span>Pisey Lim</span><span>⏱ 20hrs</span><span>⭐ 4.7 (311)</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="font-display" style="font-size:1.2rem; font-weight:700; color:var(--saffron);">$14</span>
+              <a href="#" class="btn-primary" style="padding:7px 16px; font-size:13px;">Enroll</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING / PLANS -->
+  <section style="background:var(--cream); padding:80px 24px;" aria-labelledby="pricing-heading">
+    <div style="max-width:1200px; margin:0 auto;">
+      <div style="text-align:center; margin-bottom:56px;" class="reveal">
+        <span class="section-tag">Pricing</span>
+        <h2 id="pricing-heading" class="font-display" style="font-size:2.4rem; margin-top:8px;">Simple, Transparent Pricing</h2>
+        <p style="color:#666; margin-top:12px;">Pay with ABA Pay, Wing, ACLEDA, or international cards.</p>
+      </div>
+
+      <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:24px; max-width:900px; margin:0 auto;">
+
+        <!-- Free Plan -->
+        <div class="card reveal" style="padding:32px; text-align:center;">
+          <div style="font-size:32px; margin-bottom:12px;"></div>
+          <h3 class="font-display" style="font-size:1.4rem; font-weight:700; margin-bottom:8px;">Free</h3>
+          <div class="font-display" style="font-size:3rem; font-weight:900; color:#888; margin:12px 0;">$0</div>
+          <p style="color:#888; font-size:14px; margin-bottom:24px;">per month</p>
+          <ul style="text-align:left; font-size:14px; color:#666; margin-bottom:28px; list-style:none; padding:0; display:flex; flex-direction:column; gap:10px;">
+            <li>✅ Access to 20 free courses</li>
+            <li>✅ Khmer & English subtitles</li>
+            <li>✅ Community forum access</li>
+            <li>❌ No certificate</li>
+            <li>❌ No instructor Q&A</li>
+          </ul>
+          <a href="#" class="btn-outline" style="width:100%; display:block; text-align:center; box-sizing:border-box;">Get Started Free</a>
+        </div>
+
+        <!-- Pro Plan -->
+        <div class="card reveal reveal-delay-1" style="padding:32px; text-align:center; border:2px solid var(--saffron); position:relative;">
+          <div style="position:absolute; top:-12px; left:50%; transform:translateX(-50%); background:var(--saffron); color:#fff; padding:4px 16px; border-radius:20px; font-size:12px; font-weight:700; white-space:nowrap; margin-top: 30px;">MOST POPULAR</div>
+          <div style="font-size:32px; margin-bottom:12px;"></div>
+          <h3 class="font-display" style="font-size:1.4rem; font-weight:700; margin-bottom:8px;">Pro Learner</h3>
+          <div class="font-display" style="font-size:3rem; font-weight:900; color:var(--saffron); margin:12px 0;">$9</div>
+          <p style="color:#888; font-size:14px; margin-bottom:24px;">per month (~$108/year)</p>
+          <ul style="text-align:left; font-size:14px; color:#666; margin-bottom:28px; list-style:none; padding:0; display:flex; flex-direction:column; gap:10px;">
+            <li>✅ All 180+ courses</li>
+            <li>✅ Verified certificates</li>
+            <li>✅ Instructor live Q&A</li>
+            <li>✅ Offline downloads</li>
+            <li>✅ Job placement support</li>
+          </ul>
+          <a href="#" class="btn-primary" style="width:100%; display:block; text-align:center; box-sizing:border-box;">Start Pro Plan</a>
+        </div>
+
+        <!-- Team Plan -->
+        <div class="card reveal reveal-delay-2" style="padding:32px; text-align:center;">
+          <div style="font-size:32px; margin-bottom:12px;"></div>
+          <h3 class="font-display" style="font-size:1.4rem; font-weight:700; margin-bottom:8px;">Team / Enterprise</h3>
+          <div class="font-display" style="font-size:3rem; font-weight:900; color:var(--jade); margin:12px 0;">$6</div>
+          <p style="color:#888; font-size:14px; margin-bottom:24px;">per seat/month (min. 5 seats)</p>
+          <ul style="text-align:left; font-size:14px; color:#666; margin-bottom:28px; list-style:none; padding:0; display:flex; flex-direction:column; gap:10px;">
+            <li>✅ Everything in Pro</li>
+            <li>✅ Admin dashboard</li>
+            <li>✅ Progress tracking</li>
+            <li>✅ Custom learning paths</li>
+            <li>✅ Dedicated support</li>
+          </ul>
+          <a href="contact.html" class="btn-outline" style="width:100%; display:block; text-align:center; box-sizing:border-box; border-color:var(--jade); color:var(--jade);">Contact Sales</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section style="padding:80px 24px;" aria-labelledby="faq-heading">
+    <div style="max-width:700px; margin:0 auto;">
+      <div style="text-align:center; margin-bottom:48px;" class="reveal">
+        <span class="section-tag">FAQ</span>
+        <h2 id="faq-heading" class="font-display" style="font-size:2.2rem; margin-top:8px;">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="faq-item reveal">
+        <div class="faq-question">Can I learn in Khmer language? <i class="faq-icon">+</i></div>
+        <div class="faq-answer">Yes! All courses on AngkorLearn include Khmer subtitles. Many of our courses are also fully taught in Khmer by local instructors who understand the Cambodian context.</div>
+      </div>
+
+      <div class="faq-item reveal">
+        <div class="faq-question">How do I pay in Cambodia? <i class="faq-icon">+</i></div>
+        <div class="faq-answer">We support ABA Pay, Wing, ACLEDA Mobile, True Money, and all major international credit cards (Visa, Mastercard). You can also pay in USD or Khmer Riel.</div>
+      </div>
+
+      <div class="faq-item reveal">
+        <div class="faq-question">Are certificates recognized by Cambodian employers? <i class="faq-icon">+</i></div>
+        <div class="faq-answer">Yes! We have MoU agreements with 50+ Cambodian companies including ABA Bank, Sabay Digital, Smart Axiata, and Wing. Our certificates carry significant value in the local job market.</div>
+      </div>
+
+      <div class="faq-item reveal">
+        <div class="faq-question">Is there a refund policy? <i class="faq-icon">+</i></div>
+        <div class="faq-answer">We offer a 7-day full refund guarantee on all course purchases. No questions asked. Your satisfaction is our priority.</div>
+      </div>
+
+      <div class="faq-item reveal">
+        <div class="faq-question">Can I access courses offline? <i class="faq-icon">+</i></div>
+        <div class="faq-answer">Pro and Team plan members can download course videos for offline viewing on our mobile app (iOS and Android). This is especially useful in areas with limited connectivity.</div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer" style="padding:60px 24px 32px;" role="contentinfo">
+  <div style="max-width:1200px; margin:0 auto;">
+    <div style="display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:48px; margin-bottom:48px;">
+
+      <div>
+        <div style="display:flex; align-items:center; gap:10px; margin-bottom:16px;">
+        <img style="width: 40px;" src="./assets/image.png" alt="AngkorLearn Logo">
+        <span class="font-display" style="font-size:1.2rem; font-weight:700; color:#fff;">AngkorLearn</span>
+        </div>
+        <p style="font-size:14px; line-height:1.7; color:#6b7280; max-width:280px;">Cambodia's premier online learning platform. Empowering the next generation of digital talent through accessible, expert-led education.</p>
+        <div style="display:flex; gap:12px; margin-top:20px;">
+          <a href="#" style="color:#6b7280; font-size:18px; transition:color 0.2s;" onmouseover="this.style.color='#F4841F'" onmouseout="this.style.color='#6b7280'"></a>
+          <a href="#" style="color:#6b7280; font-size:18px; transition:color 0.2s;" onmouseover="this.style.color='#F4841F'" onmouseout="this.style.color='#6b7280'"></a>
+          <a href="#" style="color:#6b7280; font-size:18px; transition:color 0.2s;" onmouseover="this.style.color='#F4841F'" onmouseout="this.style.color='#6b7280'"></a>
+          <a href="#" style="color:#6b7280; font-size:18px; transition:color 0.2s;" onmouseover="this.style.color='#F4841F'" onmouseout="this.style.color='#6b7280'"></a>
+        </div>
+      </div>
+
+      <div>
+        <h3 style="color:#fff; font-weight:700; margin-bottom:16px; font-size:15px;">Platform</h3>
+        <a class="footer-link" href="courses.html">All Courses</a>
+        <a class="footer-link" href="about.html">About Us</a>
+        <a class="footer-link" href="blog.html">Blog</a>
+        <a class="footer-link" href="contact.html">Contact</a>
+      </div>
+
+      <div>
+        <h3 style="color:#fff; font-weight:700; margin-bottom:16px; font-size:15px;">Categories</h3>
+        <a class="footer-link" href="courses.html">Web Development</a>
+        <a class="footer-link" href="courses.html">Data Science</a>
+        <a class="footer-link" href="courses.html">UI/UX Design</a>
+        <a class="footer-link" href="courses.html">Digital Marketing</a>
+      </div>
+
+      <div>
+        <h3 style="color:#fff; font-weight:700; margin-bottom:16px; font-size:15px;">Support</h3>
+        <a class="footer-link" href="contact.html">Help Center</a>
+        <a class="footer-link" href="#">Privacy Policy</a>
+        <a class="footer-link" href="#">Terms of Service</a>
+        <a class="footer-link" href="#">Become Instructor</a>
+      </div>
+    </div>
+    <div style="border-top:1px solid #1f2937; padding-top:24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+      <p style="font-size:13px; color:#6b7280;">© 2026 AngkorLearn. All rights reserved. Made with in Phnom Penh, Cambodia.</p>
+      <p style="font-size:13px; color:#6b7280;">🇰🇭 Institute of Science and Technology — Advanced Development</p>
+    </div>
+  </div>
+</footer>
+
+<button id="scrollTop" aria-label="Scroll to top">↑</button>
+<div id="toast" role="alert" aria-live="polite"></div>
+
+<style>
+  @media (max-width: 768px) {
+    .hidden-mobile { display: none !important; }
+    #menuBtn { display: block !important; }
+  }
+</style>
+<script src="js/main.js"></script>
+</body>
+</html>
